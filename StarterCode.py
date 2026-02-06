@@ -1,6 +1,6 @@
 print(". . . Running program . . .")
 
 for i in range(6):
-  print("+" * i)
+  print("*" * i)
 for i in range(4,0,-1):
-  print("+" * i)
+  print("*" * i)
